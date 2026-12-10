@@ -62,7 +62,7 @@ FROM base-system AS code-server-downloader
 
 ARG TARGETARCH=amd64
 # VERSION_UPDATE_BEGIN: code-server
-ARG CODE_SERVER_VERSION=4.149.1
+ARG CODE_SERVER_VERSION=4.150.0
 # VERSION_UPDATE_END: code-server
 
 WORKDIR /downloads
@@ -117,7 +117,7 @@ FROM base-system AS chrome-for-testing-downloader
 
 ARG TARGETARCH=amd64
 # VERSION_UPDATE_BEGIN: chrome
-ARG GOOGLE_CHROME_VERSION=159.0.8154.59
+ARG GOOGLE_CHROME_VERSION=160.0.8195.19
 # VERSION_UPDATE_END: chrome
 
 WORKDIR /downloads

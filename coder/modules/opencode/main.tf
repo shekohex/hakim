@@ -99,7 +99,7 @@ variable "opencode_version" {
   type        = string
   description = "The version of OpenCode to install."
   # VERSION_UPDATE_BEGIN: opencode
-  default     = "2.5.0"
+  default     = "2.5.1"
   # VERSION_UPDATE_END: opencode
 }
 
